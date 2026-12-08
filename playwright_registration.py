@@ -27,4 +27,5 @@ with sync_playwright() as playwright:
 
     # Проверяем, что появился заголовок "Dashboard"
     dashboard_title = page.get_by_test_id('dashboard-toolbar-title-text')
+    expect(dashboard_title).to_be_visible()
     expect(dashboard_title).to_have_text("Dashboard")
